@@ -1,7 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 export default {
   content: ['./public/**/*.{html,js}'],
-  safelist: ['btn-primary', 'btn-outline', 'btn-icon', 'pill', 'card'],
   theme: {
     extend: {
       fontFamily: {

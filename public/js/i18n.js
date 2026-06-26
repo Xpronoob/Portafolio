@@ -25,6 +25,9 @@ export const translations = {
     'exp.liceo.b3': 'Base de datos MySQL desplegada en VPS Ubuntu con Apache.',
     'exp.liceo.live': 'Ir a la web',
     'exp.fintech': 'Además: experiencia construyendo plataformas administrativas y módulos Fintech (KYC, créditos, préstamos) en entornos profesionales.',
+    'contact.title': 'Contacto',
+    'contact.subtitle': '¿Tienes un proyecto o reto técnico? Hablemos.',
+    'footer.note': 'Construido de extremo a extremo · Desplegado en producción',
   },
   en: {
     'hero.role': 'Full Stack Software Engineer',
@@ -52,6 +55,9 @@ export const translations = {
     'exp.liceo.b3': 'MySQL database deployed on an Ubuntu VPS with Apache.',
     'exp.liceo.live': 'Visit site',
     'exp.fintech': 'Also: experience building admin platforms and Fintech modules (KYC, credit, loans) in professional settings.',
+    'contact.title': 'Contact',
+    'contact.subtitle': 'Got a project or a technical challenge? Let’s talk.',
+    'footer.note': 'Built end to end · Deployed in production',
   }
 }
 

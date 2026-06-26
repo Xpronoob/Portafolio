@@ -186,119 +186,24 @@
         <p data-i18n="proj.nda" class="mt-4 text-sm italic text-slate-500 dark:text-slate-400">Trabajo profesional en Fintech bajo NDA — no público.</p>
       </section>
 
-      <hr class="mb-4 border-gray-500 border-dotted dark:border-white" />
+      <!-- CONTACTO -->
+      <section id="contacto" class="py-8 text-center">
+        <h2 data-i18n="contact.title" class="mb-2 text-2xl font-semibold">Contacto</h2>
+        <p data-i18n="contact.subtitle" class="mb-5 text-slate-600 dark:text-slate-400">¿Tienes un proyecto o reto técnico? Hablemos.</p>
+        <div class="flex flex-wrap justify-center gap-2">
+          <a href="https://github.com/xpronoob" class="btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+          <a href="https://wa.me/50683777700" class="btn-outline"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+          <a href="https://t.me/xpronoob" class="btn-outline"><i class="fa-brands fa-telegram"></i> Telegram</a>
+          <!-- Ocultos hasta tener datos: quitar 'hidden' y poner href real para activar -->
+          <a href="#" class="btn-outline" hidden><i class="fa-solid fa-envelope"></i> Email</a>
+          <a href="#" class="btn-outline" hidden><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+        </div>
+      </section>
+    </main>
 
-      <!-- PROYECTOS -->
-      <h3 class="text-blue-400 text-2xl m-2 font-semibold">
-        Proyectos <i class="fa-solid fa-code"></i>
-      </h3>
-
-      <!-- PROYECTO #1 -->
-      <div class="flex flex-wrap justify-center lg:items-center mb-4 mx-2">
-        <div>
-          <!-- TITLE -->
-          <h3 class="text-gray-800 mb-1 font-semibold text-lg dark:text-white">
-            Portafolio Web
-          </h3>
-          <!-- IMG -->
-          <div
-            class="border-2 mr-5 max-w-xs xs:max-w-md sm:max-w-2xl lg:max-w-full aspect-w-16 aspect-h-9"
-          >
-            <img
-              src="./img/ssPortfolio.PNG"
-              alt=""
-              loading="lazy"
-              class="object-cover"
-            />
-          </div>
-        </div>
-        <!-- INFO -->
-        <div id="proyects" class="mb-2">
-          <!-- <p class="dark:text-gray-300">2023-2024</p> -->
-          <div class="ml-3 text-lg dark:text-gray-300">
-            <p>
-              • Simple portafolio web desarrollado con Node.js y TailwindCSS.
-            </p>
-          </div>
-          <div class="flex flex-wrap gap-2 justify-center">
-            <div>
-              <a
-                href="https://github.com/Xpronoob/Portafolio"
-                class="inline-block text-xl border-2 border-black rounded p-1 hover:bg-gray-200 dark:bg-white dark:border-white dark:hover:bg-gray-300"
-              >
-                <i class="fa-brands fa-github fa-lg" style="color: #000000"></i>
-                Ver Código
-              </a>
-            </div>
-            <div>
-              <a
-                href="https://portfolio-xpronoobs-projects.vercel.app/"
-                class="inline-block text-xl border-2 border-black rounded p-1 hover:bg-gray-200 dark:bg-white dark:border-white dark:hover:bg-gray-300"
-              >
-                <i class="fas fa-eye fa-lg"></i>
-                Ir a la web
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- PROYECTO #2 -->
-      <div class="flex flex-wrap justify-center items-center mb-4 mx-2">
-        <div>
-          <!-- TITLE -->
-          <h3 class="text-gray-800 mb-1 font-semibold text-lg dark:text-white">
-            Sistema de Autenticación, Usuarios y Roles
-          </h3>
-          <!-- IMG -->
-          <div
-            class="border-2 mr-5 max-w-xs xs:max-w-md sm:max-w-2xl lg:max-w-full aspect-w-16 aspect-h-9"
-          >
-            <img
-              src="./img/ssProyecto2.png"
-              alt=""
-              loading="lazy"
-              class="object-cover"
-            />
-          </div>
-        </div>
-        <!-- INFO -->
-        <div id="proyects" class="mb-2">
-          <!-- <p class="dark:text-gray-300">2023-2024</p> -->
-          <div class="ml-3 text-lg dark:text-gray-300 max-w-lg">
-            <p>
-              • API REST de autenticación utilizando JWT, desarrollada bajo
-              principios de Clean Architecture en Node.js, Express.js y
-              TypeScript.
-            </p>
-            <p>
-              • Implementación de un sitio web en React para gestionar la
-              administración
-            </p>
-          </div>
-          <div class="flex flex-wrap gap-2 justify-center">
-            <div>
-              <a
-                href="https://github.com/Xpronoob/ts-authentication-api"
-                class="inline-block text-xl border-2 border-black rounded p-1 hover:bg-gray-200 dark:bg-white dark:border-white dark:hover:bg-gray-300"
-              >
-                <i class="fa-brands fa-github fa-lg" style="color: #000000"></i>
-                Ver Backend
-              </a>
-            </div>
-            <div>
-              <a
-                href="https://github.com/Xpronoob/react-authentication-router"
-                class="inline-block text-xl border-2 border-black rounded p-1 hover:bg-gray-200 dark:bg-white dark:border-white dark:hover:bg-gray-300"
-              >
-                <i class="fa-brands fa-github fa-lg" style="color: #000000"></i>
-                Ver Frontend
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+    <footer class="mx-auto max-w-3xl px-4 py-8 text-center text-sm text-slate-500">
+      <p data-i18n="footer.note">Construido de extremo a extremo · Desplegado en producción</p>
+    </footer>
 
     <script type="module" src="./js/main.js"></script>
   </body>
