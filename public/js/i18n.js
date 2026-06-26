@@ -11,8 +11,10 @@ export const translations = {
     'proj.title': 'Proyectos',
     'proj.ecommerce.desc': 'Tienda full stack: frontend React + TypeScript y API en TypeScript.',
     'proj.auth.desc': 'API REST de autenticación con JWT (Clean Architecture) y panel de administración en React.',
+    'proj.auth.title': 'Sistema de Autenticación, Usuarios y Roles',
     'proj.salon.desc': 'Sitio para cliente real (salón de belleza), desplegado en VPS con Cloudflare.',
     'proj.portfolio.desc': 'Este sitio: portafolio en Node.js + TailwindCSS.',
+    'proj.portfolio.title': 'Portafolio Web',
     'proj.nda': 'Trabajo profesional en Fintech bajo NDA — no público.',
     'proj.code': 'Código',
     'proj.backend': 'Backend',
@@ -41,8 +43,10 @@ export const translations = {
     'proj.title': 'Projects',
     'proj.ecommerce.desc': 'Full stack store: React + TypeScript frontend and a TypeScript API.',
     'proj.auth.desc': 'JWT authentication REST API (Clean Architecture) with a React admin panel.',
+    'proj.auth.title': 'Authentication, Users & Roles System',
     'proj.salon.desc': 'Real client site (beauty salon), deployed on a VPS with Cloudflare.',
     'proj.portfolio.desc': 'This site: a portfolio built with Node.js + TailwindCSS.',
+    'proj.portfolio.title': 'Web Portfolio',
     'proj.nda': 'Professional Fintech work under NDA — not public.',
     'proj.code': 'Code',
     'proj.backend': 'Backend',
@@ -62,13 +66,14 @@ export const translations = {
 }
 
 export function applyLang(lang) {
-  const dict = translations[lang] || translations.es
+  const resolved = translations[lang] ? lang : 'es'
+  const dict = translations[resolved]
   document.querySelectorAll('[data-i18n]').forEach((el) => {
     const key = el.getAttribute('data-i18n')
     if (dict[key] !== undefined) el.textContent = dict[key]
   })
-  document.documentElement.lang = lang
-  localStorage.setItem('lang', lang)
+  document.documentElement.lang = resolved
+  localStorage.setItem('lang', resolved)
 }
 
 export function initLang() {

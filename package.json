@@ -8,6 +8,7 @@
     "start": "node index.js",
     "dev": "node --watch index.js",
     "dev:tailwind": "npx tailwindcss -i ./src/tailwind.css -o ./public/style.css --watch",
+    "check-i18n": "node scripts/check-i18n.mjs",
     "test": "test"
   },
   "repository": {
