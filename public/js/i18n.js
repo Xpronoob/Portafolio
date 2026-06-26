@@ -18,6 +18,13 @@ export const translations = {
     'proj.backend': 'Backend',
     'proj.frontend': 'Frontend',
     'proj.live': 'Ver web',
+    'exp.title': 'Experiencia',
+    'exp.liceo.role': 'Desarrollador — Liceo de San Antonio de Desamparados',
+    'exp.liceo.b1': 'Plataforma de anuncios y contenido con PHP/Laravel y Node.js.',
+    'exp.liceo.b2': 'Autenticación, roles y panel administrativo para docentes.',
+    'exp.liceo.b3': 'Base de datos MySQL desplegada en VPS Ubuntu con Apache.',
+    'exp.liceo.live': 'Ir a la web',
+    'exp.fintech': 'Además: experiencia construyendo plataformas administrativas y módulos Fintech (KYC, créditos, préstamos) en entornos profesionales.',
   },
   en: {
     'hero.role': 'Full Stack Software Engineer',
@@ -38,6 +45,13 @@ export const translations = {
     'proj.backend': 'Backend',
     'proj.frontend': 'Frontend',
     'proj.live': 'View site',
+    'exp.title': 'Experience',
+    'exp.liceo.role': 'Developer — Liceo de San Antonio de Desamparados',
+    'exp.liceo.b1': 'Announcements and content platform with PHP/Laravel and Node.js.',
+    'exp.liceo.b2': 'Authentication, roles and an admin panel for teachers.',
+    'exp.liceo.b3': 'MySQL database deployed on an Ubuntu VPS with Apache.',
+    'exp.liceo.live': 'Visit site',
+    'exp.fintech': 'Also: experience building admin platforms and Fintech modules (KYC, credit, loans) in professional settings.',
   }
 }
 
