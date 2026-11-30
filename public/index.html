@@ -3,16 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kevin Marin — Ingeniero de Software Full Stack</title>
+    <title>Kevin Marín — Desarrollador Full Stack e Infraestructura</title>
     <meta
       name="description"
-      content="Ingeniero de Software Full Stack. Diseño y construyo aplicaciones de extremo a extremo: de la base de datos al deploy."
+      content="Kevin Marín, desarrollador full stack e infraestructura: sistemas de principio a fin, desde la arquitectura y el código hasta el despliegue y la operación en producción."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Kevin Marin — Ingeniero de Software Full Stack" />
+    <meta property="og:title" content="Kevin Marín — Desarrollador Full Stack e Infraestructura" />
     <meta
       property="og:description"
-      content="Aplicaciones full stack de extremo a extremo: base de datos, backend, frontend e infraestructura."
+      content="Desarrollador de sistemas de principio a fin: desde la idea y la arquitectura hasta el código, el despliegue y la operación en producción."
     />
     <meta property="og:image" content="https://portfolio-xpronoobs-projects.vercel.app/img/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -20,7 +20,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
     <link
@@ -28,172 +28,203 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
     />
     <link rel="stylesheet" href="./style.css" />
-    <script>if(localStorage.getItem('darkMode')==='true')document.documentElement.classList.add('dark')</script>
+    <script>try{if(localStorage.getItem('darkMode')==='true')document.documentElement.classList.add('dark')}catch(e){}</script>
   </head>
 
-  <body class="bg-slate-50 font-sans text-slate-800 transition-colors dark:bg-slate-950 dark:text-slate-100">
-    <!-- Barra de controles -->
-    <div class="mx-auto flex max-w-3xl items-center justify-end gap-2 px-4 pt-5">
-      <button id="langToggle" class="btn-icon w-9 text-xs font-semibold" aria-label="Cambiar idioma">EN</button>
-      <button id="themeToggle" class="btn-icon" aria-label="Cambiar tema">
-        <i class="fa-solid fa-moon"></i>
-      </button>
-    </div>
+  <body class="bg-ink-50 font-sans leading-relaxed text-ink-900 antialiased dark:bg-ink-900 dark:text-ink-100">
+    <!-- Barra superior -->
+    <header class="sticky top-0 z-10 border-b border-ink-200 bg-ink-50/90 backdrop-blur dark:border-ink-700 dark:bg-ink-900/90">
+      <div class="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3">
+        <a href="#hero" class="font-display text-lg font-bold">Kevin Marín</a>
+        <nav class="hidden gap-5 text-sm md:flex" aria-label="Secciones">
+          <a href="#destacado" data-i18n="nav.featured" class="muted hover:text-accent dark:hover:text-accent-light">Destacado</a>
+          <a href="#productos" data-i18n="nav.products" class="muted hover:text-accent dark:hover:text-accent-light">Productos</a>
+          <a href="#infra" data-i18n="nav.infra" class="muted hover:text-accent dark:hover:text-accent-light">Infraestructura</a>
+          <a href="#experiencia" data-i18n="nav.exp" class="muted hover:text-accent dark:hover:text-accent-light">Experiencia</a>
+          <a href="#contacto" data-i18n="nav.contact" class="muted hover:text-accent dark:hover:text-accent-light">Contacto</a>
+        </nav>
+        <div class="flex items-center gap-2">
+          <button id="langToggle" class="btn-icon w-9 text-xs font-semibold" aria-label="Cambiar idioma">EN</button>
+          <button id="themeToggle" class="btn-icon" aria-label="Cambiar tema">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+        </div>
+      </div>
+    </header>
 
-    <main class="mx-auto max-w-3xl px-4">
+    <main class="mx-auto flex max-w-5xl flex-col gap-20 px-4 pb-16">
       <!-- HERO -->
-      <section id="hero" class="flex flex-col items-center gap-5 py-12 text-center sm:flex-row sm:text-left">
-        <img src="./img/logo.png" alt="Kevin Marin" class="h-28 w-28 rounded-full object-cover sm:h-32 sm:w-32" />
-        <div>
-          <h1 class="text-3xl font-bold sm:text-4xl">Kevin Marin</h1>
-          <p data-i18n="hero.role" class="mt-1 text-lg font-medium text-accent">Ingeniero de Software Full Stack</p>
-          <p data-i18n="hero.tagline" class="mt-3 max-w-xl text-slate-600 dark:text-slate-400">
-            Diseño y construyo aplicaciones de extremo a extremo: de la base de datos al deploy.
-          </p>
-          <div class="mt-5 flex flex-wrap justify-center gap-2 sm:justify-start">
-            <a href="#contacto" data-i18n="hero.cta" class="btn-primary">Contacto</a>
+      <section id="hero" class="flex scroll-mt-20 flex-col items-start gap-6 pt-14 sm:flex-row sm:items-center sm:gap-8">
+        <img src="./img/logo.png" alt="Kevin Marín" class="h-24 w-24 shrink-0 rounded-full object-cover sm:h-32 sm:w-32" />
+        <div class="flex flex-col gap-3">
+          <p data-i18n="hero.meta" class="eyebrow">San José, Costa Rica</p>
+          <h1 class="text-4xl font-bold tracking-tight sm:text-5xl">Kevin Alonso Marín Aguilar</h1>
+          <p data-i18n="hero.role" class="text-lg font-medium accent-text">Ingeniero en Sistemas · Desarrollador Full Stack e Infraestructura</p>
+          <p data-i18n="hero.tagline" class="max-w-2xl text-lg muted">Desarrollador de sistemas de principio a fin: desde la idea y la arquitectura hasta el código, el despliegue y la operación en producción.</p>
+          <div class="mt-2 flex flex-wrap gap-2">
+            <a href="#destacado" data-i18n="hero.work" class="btn-primary">Ver mi trabajo</a>
+            <a href="#contacto" data-i18n="hero.cta" class="btn-outline">Contacto</a>
             <!-- CV oculto hasta tener PDF: quitar 'hidden' y poner href al PDF para activar -->
-            <a href="#" class="btn-outline" hidden>
-              <i class="fas fa-download"></i> CV
-            </a>
+            <a href="#" class="btn-outline" hidden><i class="fas fa-download"></i> CV</a>
           </div>
         </div>
       </section>
 
-      <!-- QUÉ HAGO -->
-      <section id="capacidades" class="py-8">
-        <h2 data-i18n="cap.title" class="mb-5 text-2xl font-semibold">Qué hago</h2>
-        <div class="grid gap-4 sm:grid-cols-2">
-          <div class="card">
-            <h3 data-i18n="cap.frontend" class="mb-3 font-semibold text-accent">Frontend</h3>
-            <div class="flex flex-wrap gap-2">
-              <span class="pill">React</span><span class="pill">TypeScript</span>
-              <span class="pill">Next.js</span><span class="pill">Tailwind</span>
-              <span class="pill">Framer Motion</span>
-            </div>
+      <!-- SOBRE MÍ -->
+      <section id="sobre-mi" class="flex flex-col gap-4">
+        <h2 data-i18n="about.title" class="section-title">Sobre mí</h2>
+        <p data-i18n="about.body" class="max-w-3xl text-lg">Soy un desarrollador completo. Me involucro en todo el ciclo de un sistema: entiendo el problema, diseño la solución, construyo cada parte, la pongo en producción y la mantengo funcionando. Me adapto a cualquier industria y tecnología, y llevo productos desde cero hasta usuarios reales.</p>
+      </section>
+
+      <!-- LO QUE SÉ HACER -->
+      <section id="capacidades" class="flex flex-col gap-6">
+        <h2 data-i18n="skills.title" class="section-title">Lo que sé hacer</h2>
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="card"><h3 data-i18n="skills.1.t">Análisis y diseño de soluciones</h3><p data-i18n="skills.1.d">Entiendo el problema y el negocio, defino la arquitectura y elijo la tecnología adecuada para cada caso.</p></div>
+          <div class="card"><h3 data-i18n="skills.2.t">Desarrollo frontend</h3><p data-i18n="skills.2.d">Aplicaciones web y móviles claras, rápidas y adaptadas a cualquier pantalla.</p></div>
+          <div class="card"><h3 data-i18n="skills.3.t">Desarrollo backend y APIs</h3><p data-i18n="skills.3.d">Lógica de negocio, bases de datos, seguridad e integración con otros sistemas y servicios.</p></div>
+          <div class="card"><h3 data-i18n="skills.4.t">Inteligencia artificial</h3><p data-i18n="skills.4.d">Integro inteligencia artificial en productos reales: agentes de IA, automatización y visión por computadora.</p></div>
+          <div class="card"><h3 data-i18n="skills.5.t">Infraestructura y despliegue</h3><p data-i18n="skills.5.d">Servidores, contenedores, despliegue continuo, respaldos y monitoreo para que todo esté siempre disponible.</p></div>
+          <div class="card"><h3 data-i18n="skills.6.t">Mantenimiento y mejora continua</h3><p data-i18n="skills.6.d">Mido, pruebo y mejoro los sistemas en producción, y documento para que cualquier equipo pueda operarlos.</p></div>
+        </div>
+      </section>
+
+      <!-- PROYECTO DESTACADO -->
+      <section id="destacado" class="flex scroll-mt-20 flex-col gap-6">
+        <div class="flex flex-col gap-2">
+          <p data-i18n="feat.eyebrow" class="eyebrow">Proyecto destacado · Confidencial · 2025 – actualidad</p>
+          <h2 data-i18n="feat.title" class="section-title">Plataforma de crédito digital desde el celular</h2>
+          <p data-i18n="feat.intro" class="max-w-3xl muted">Estoy en este proyecto desde el primer día. El cliente pide su préstamo desde la app, verifica su identidad sin ir a una oficina y recibe el dinero en su cuenta apenas firma. Estas son las partes que construí:</p>
+        </div>
+        <div class="flex flex-col gap-8 rounded-xl border border-ink-200 bg-white p-6 sm:p-8 dark:border-ink-700 dark:bg-ink-800">
+          <div class="grid gap-x-10 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div class="flex flex-col gap-1"><h3 data-i18n="feat.1.t" class="font-bold">Registro guiado (KYC)</h3><p data-i18n="feat.1.d" class="text-sm muted">Un recorrido paso a paso que el cliente no puede saltarse: datos, prueba de vida, documento, cuenta bancaria y firma. Si una identificación ya fue rechazada, la solicitud se bloquea sola.</p></div>
+            <div class="flex flex-col gap-1"><h3 data-i18n="feat.2.t" class="font-bold">Modelo propio para leer el DPI</h3><p data-i18n="feat.2.d" class="text-sm muted">Entrené una red neuronal que encuentra el documento en la cámara, reconoce si es el frente o el reverso y toma la foto sola cuando está quieto. Corre dentro del teléfono.</p></div>
+            <div class="flex flex-col gap-1"><h3 data-i18n="feat.3.t" class="font-bold">Prueba de vida</h3><p data-i18n="feat.3.d" class="text-sm muted">Pide parpadear, sonreír y girar la cabeza hacia un lado elegido al azar, y detecta si le muestran una pantalla o una foto en vez de una cara real.</p></div>
+            <div class="flex flex-col gap-1"><h3 data-i18n="feat.4.t" class="font-bold">Reconocimiento facial</h3><p data-i18n="feat.4.d" class="text-sm muted">Compara la selfie, la foto del documento y la foto del registro oficial de identidad. Lo calibré con clientes reales y el analista solo revisa a mano los casos dudosos.</p></div>
+            <div class="flex flex-col gap-1"><h3 data-i18n="feat.5.t" class="font-bold">Desembolso bancario automático</h3><p data-i18n="feat.5.d" class="text-sm muted">Conecté la plataforma con el sistema empresarial del banco. Al firmar, el dinero se transfiere solo; si algo falla, el sistema sabe cuándo es seguro reintentar y nunca paga dos veces.</p></div>
+            <div class="flex flex-col gap-1"><h3 data-i18n="feat.6.t" class="font-bold">App móvil e infraestructura</h3><p data-i18n="feat.6.d" class="text-sm muted">App Android con actualizaciones automáticas, notificaciones, escáner de documentos e inicio de sesión con Google. Además diseñé y opero el servidor de toda la plataforma.</p></div>
           </div>
-          <div class="card">
-            <h3 data-i18n="cap.backend" class="mb-3 font-semibold text-accent">Backend</h3>
-            <div class="flex flex-wrap gap-2">
-              <span class="pill">Node.js</span><span class="pill">Express</span>
-              <span class="pill">REST APIs</span><span class="pill">JWT / Auth</span>
-              <span class="pill">Prisma</span>
-            </div>
-          </div>
-          <div class="card">
-            <h3 data-i18n="cap.db" class="mb-3 font-semibold text-accent">Base de Datos</h3>
-            <div class="flex flex-wrap gap-2">
-              <span class="pill">PostgreSQL</span><span class="pill">Prisma ORM</span>
-              <span class="pill">Modelado relacional</span><span class="pill">SQL avanzado</span>
-            </div>
-          </div>
-          <div class="card">
-            <h3 data-i18n="cap.infra" class="mb-3 font-semibold text-accent">Infra / DevOps</h3>
-            <div class="flex flex-wrap gap-2">
-              <span class="pill">Docker</span><span class="pill">VPS Linux</span>
-              <span class="pill">Cloudflare</span><span class="pill">Coolify</span>
-              <span class="pill">CI/CD</span>
-            </div>
-          </div>
+        </div>
+      </section>
+
+      <!-- PRODUCTOS TRIDEV -->
+      <section id="productos" class="flex scroll-mt-20 flex-col gap-6">
+        <div class="flex flex-col gap-2">
+          <p data-i18n="prod.eyebrow" class="eyebrow">Productos de Tridev SKH</p>
+          <h2 data-i18n="prod.title" class="section-title">Lo que hemos creado como empresa</h2>
+        </div>
+        <div class="grid gap-4 lg:grid-cols-3">
+          <div class="card border-accent dark:border-accent-light lg:col-span-3"><span data-i18n="prod.featured" class="self-start rounded bg-accent-soft px-2 py-0.5 font-mono text-xs uppercase tracking-widest text-accent dark:bg-accent-deep dark:text-accent-light">Destacado</span><h3 data-i18n="prod.1.t">Tech Provider de Meta: WhatsApp para empresas</h3><p data-i18n="prod.1.d">Como proveedores tecnológicos oficiales de Meta, conectamos WhatsApp, Messenger e Instagram de nuestros clientes con sus sistemas, sin que se pierda ni se duplique un mensaje.</p></div>
+          <div class="card lg:col-span-2"><h3 data-i18n="prod.2.t">CRM con agentes de IA</h3><p data-i18n="prod.2.d">Plataforma para que las empresas gestionen sus conversaciones con clientes, con agentes de IA que atienden por WhatsApp, por teléfono y en la web y pasan a una persona cuando hace falta. Cada cambio en los agentes se valida con pruebas automáticas antes de publicarse.</p></div>
+          <div class="card"><h3 data-i18n="prod.3.t">Plataforma de tiendas en línea</h3><p data-i18n="prod.3.d">Plataforma para varias marcas, con inventario en sucursales, envíos por zona, pedidos por WhatsApp y panel de administración.</p></div>
+        </div>
+      </section>
+
+      <!-- INFRAESTRUCTURA -->
+      <section id="infra" class="flex scroll-mt-20 flex-col gap-6">
+        <div class="flex flex-col gap-2">
+          <p data-i18n="infra.eyebrow" class="eyebrow">Servidores e infraestructura</p>
+          <h2 data-i18n="infra.title" class="section-title">Despliegue y operación</h2>
+          <p data-i18n="infra.sub" class="max-w-3xl muted">Me encargo de que los sistemas estén en línea, rápidos, seguros y respaldados. Diseñé y opero casi toda la infraestructura de los sistemas en los que trabajo.</p>
+        </div>
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="card"><h3 data-i18n="infra.1.t">Servidores VPS propios</h3><p data-i18n="infra.1.d">Administro varios servidores Linux. Desde internet solo se ve la puerta de entrada; todo lo demás queda en redes internas.</p></div>
+          <div class="card"><h3 data-i18n="infra.2.t">Docker y contenedores</h3><p data-i18n="infra.2.d">Cada sistema va en contenedores: varias copias del servicio principal, procesos aparte para pagos y reportes, y su propia base de datos.</p></div>
+          <div class="card"><h3 data-i18n="infra.3.t">Coolify y despliegue continuo</h3><p data-i18n="infra.3.d">Migré servicios a Coolify, con certificados automáticos y despliegue desde GitHub. En la plataforma de agentes, cada cambio pasa pruebas automáticas antes de entrar.</p></div>
+          <div class="card"><h3 data-i18n="infra.4.t">nginx, Cloudflare y HTTPS</h3><p data-i18n="infra.4.d">Proxy que reparte el tráfico, certificados de seguridad, protección de Cloudflare, límites por visitante y encabezados de seguridad.</p></div>
+          <div class="card"><h3 data-i18n="infra.5.t">Bases de datos en producción</h3><p data-i18n="infra.5.d">PostgreSQL con conexiones optimizadas y Redis para colas de trabajo. Las actualizaciones de la base se aplican de forma segura antes de cada despliegue.</p></div>
+          <div class="card"><h3 data-i18n="infra.6.t">Respaldos y recuperación</h3><p data-i18n="infra.6.d">Copias automáticas diarias de la base de datos y los archivos en la nube, con scripts probados para restaurarlo todo.</p></div>
+          <div class="card"><h3 data-i18n="infra.7.t">Pruebas de carga</h3><p data-i18n="infra.7.d">Antes de sumar un cliente nuevo simulo picos de tráfico, fallas y reinicios, y verifico que no se pierda ni se duplique ningún mensaje.</p></div>
+          <div class="card"><h3 data-i18n="infra.8.t">Monitoreo y guías</h3><p data-i18n="infra.8.d">Chequeos de salud de cada servicio y guías paso a paso para desplegar, actualizar y recuperar cada sistema sin depender de mí.</p></div>
+          <div class="card"><h3 data-i18n="infra.9.t">Seguridad</h3><p data-i18n="infra.9.d">Datos sensibles cifrados, verificación de firmas en los mensajes que llegan de Meta y versiones actualizadas para cerrar vulnerabilidades.</p></div>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <span class="pill">Linux / VPS</span><span class="pill">Docker</span><span class="pill">Docker Compose</span><span class="pill">Coolify</span><span class="pill">Traefik</span><span class="pill">nginx</span><span class="pill">Cloudflare</span><span class="pill">GitHub Actions</span><span class="pill">PostgreSQL</span><span class="pill">PgBouncer</span><span class="pill">Redis</span><span class="pill">Vercel</span>
         </div>
       </section>
 
       <!-- EXPERIENCIA -->
-      <section id="experiencia" class="py-8">
-        <h2 data-i18n="exp.title" class="mb-5 text-2xl font-semibold">Experiencia</h2>
-        <div class="card">
-          <div class="flex items-baseline justify-between gap-2">
-            <h3 data-i18n="exp.liceo.role" class="font-semibold">Desarrollador — Liceo de San Antonio de Desamparados</h3>
-            <span class="text-sm text-slate-500 dark:text-slate-400">2023–2024</span>
-          </div>
-          <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-slate-600 dark:text-slate-400">
-            <li data-i18n="exp.liceo.b1">Plataforma de anuncios y contenido con PHP/Laravel y Node.js.</li>
-            <li data-i18n="exp.liceo.b2">Autenticación, roles y panel administrativo para docentes.</li>
-            <li data-i18n="exp.liceo.b3">Base de datos MySQL desplegada en VPS Ubuntu con Apache.</li>
-          </ul>
-          <a href="https://liceo-san-antonio.com" target="_blank" rel="noopener noreferrer" class="btn-outline mt-4"><i class="fas fa-eye"></i> <span data-i18n="exp.liceo.live">Ir a la web</span></a>
-        </div>
-        <p data-i18n="exp.fintech" class="mt-4 text-sm text-slate-600 dark:text-slate-400">
-          Además: experiencia construyendo plataformas administrativas y módulos Fintech (KYC, créditos, préstamos) en entornos profesionales.
-        </p>
+      <section id="experiencia" class="flex scroll-mt-20 flex-col gap-6">
+        <h2 data-i18n="exp.title" class="section-title">Experiencia</h2>
+        <ol class="flex flex-col gap-8 border-l-2 border-ink-200 pl-6 dark:border-ink-700">
+          <li class="flex flex-col gap-2">
+            <span class="font-mono text-xs muted">2025 – <span data-i18n="exp.now">actualidad</span></span>
+            <h3 data-i18n="exp.kgt.role" class="text-lg font-bold">Desarrollador Full Stack e Infraestructura · Plataforma de crédito digital (confidencial)</h3>
+            <ul class="flex max-w-3xl list-disc flex-col gap-1 pl-5 text-sm muted">
+              <li data-i18n="exp.kgt.b1">En el proyecto desde el primer día: plataforma de crédito digital donde el cliente solicita, verifica su identidad y recibe el préstamo desde el celular.</li>
+              <li data-i18n="exp.kgt.b2">Construí el registro guiado (KYC), el modelo propio que lee el documento de identidad, la prueba de vida, el reconocimiento facial y el desembolso bancario automático.</li>
+              <li data-i18n="exp.kgt.b3">Desarrollé la app Android y diseñé y opero la infraestructura de producción.</li>
+            </ul>
+          </li>
+          <li class="flex flex-col gap-2">
+            <span class="font-mono text-xs muted">2026 – <span data-i18n="exp.now">actualidad</span></span>
+            <h3 data-i18n="exp.kcr.role" class="text-lg font-bold">Desarrollador Full Stack · Plataforma de financiamiento de motos (confidencial)</h3>
+            <p data-i18n="exp.kcr.b1" class="max-w-3xl text-sm muted">Colaboré en la plataforma de financiamiento de motos para repartidores: estado de cuenta, liquidación semanal y prueba de vida.</p>
+          </li>
+          <li class="flex flex-col gap-2">
+            <span class="font-mono text-xs muted">2023 – 2024</span>
+            <h3 data-i18n="exp.salon.role" class="text-lg font-bold">Proyecto universitario · Salón de belleza</h3>
+            <p data-i18n="exp.salon.b1" class="max-w-3xl text-sm muted">Sitio web para un salón de belleza real, desarrollado como proyecto universitario. Fui el desarrollador principal y lo publiqué en un servidor propio protegido con Cloudflare.</p>
+          </li>
+          <li class="flex flex-col gap-2">
+            <span class="font-mono text-xs muted">2023 – 2024</span>
+            <h3 data-i18n="exp.liceo.role" class="text-lg font-bold">Desarrollador de Software · Liceo de San Antonio de Desamparados</h3>
+            <p data-i18n="exp.liceo.b1" class="max-w-3xl text-sm muted">Plataforma de anuncios y contenido del colegio, con acceso por roles para docentes, colaboradores, estudiantes y padres, publicada en su propio servidor.</p>
+          </li>
+        </ol>
       </section>
 
-      <!-- PROYECTOS -->
-      <section id="proyectos" class="py-8">
-        <h2 data-i18n="proj.title" class="mb-5 text-2xl font-semibold">Proyectos</h2>
-        <div class="grid gap-4 sm:grid-cols-2">
-          <!-- Ecommerce -->
-          <article class="card flex flex-col">
-            <div class="mb-3 aspect-video overflow-hidden rounded-lg bg-slate-100 dark:bg-slate-800">
-              <img src="./img/ssProyecto2.png" alt="Ecommerce" loading="lazy" class="h-full w-full object-cover" />
-            </div>
-            <h3 class="font-semibold">Ecommerce</h3>
-            <p data-i18n="proj.ecommerce.desc" class="mt-1 text-sm text-slate-600 dark:text-slate-400">Tienda full stack: frontend React + TypeScript y API en TypeScript.</p>
-            <div class="mt-3 flex flex-wrap gap-2">
-              <span class="pill">React</span><span class="pill">TypeScript</span><span class="pill">REST API</span>
-            </div>
-            <div class="mt-4 flex flex-wrap gap-2">
+      <!-- PROYECTOS PÚBLICOS -->
+      <section id="proyectos" class="flex scroll-mt-20 flex-col gap-6">
+        <div class="flex flex-col gap-2">
+          <h2 data-i18n="proj.title" class="section-title">Proyectos públicos</h2>
+          <p data-i18n="proj.sub" class="muted">Código abierto en GitHub.</p>
+        </div>
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="card">
+            <h3 data-i18n="proj.ecommerce.title">Tienda en línea (2024)</h3>
+            <p data-i18n="proj.ecommerce.desc">Primera versión de mi plataforma de comercio electrónico, con pagos en línea y panel de administración.</p>
+            <div class="mt-auto flex flex-wrap gap-2 pt-2">
               <a href="https://github.com/Xpronoob/Ecommerce-React" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-github"></i> <span data-i18n="proj.frontend">Frontend</span></a>
               <a href="https://github.com/Xpronoob/Ecommerce-API" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-github"></i> <span data-i18n="proj.backend">Backend</span></a>
             </div>
           </article>
-
-          <!-- Auth -->
-          <article class="card flex flex-col">
-            <div class="mb-3 aspect-video overflow-hidden rounded-lg bg-slate-100 dark:bg-slate-800">
-              <img src="./img/ssProyecto2.png" alt="Sistema de Autenticación" loading="lazy" class="h-full w-full object-cover" />
-            </div>
-            <h3 data-i18n="proj.auth.title" class="font-semibold">Sistema de Autenticación, Usuarios y Roles</h3>
-            <p data-i18n="proj.auth.desc" class="mt-1 text-sm text-slate-600 dark:text-slate-400">API REST de autenticación con JWT (Clean Architecture) y panel de administración en React.</p>
-            <div class="mt-3 flex flex-wrap gap-2">
-              <span class="pill">Node.js</span><span class="pill">TypeScript</span><span class="pill">JWT</span>
-            </div>
-            <div class="mt-4 flex flex-wrap gap-2">
+          <article class="card">
+            <h3 data-i18n="proj.auth.title">Sistema de usuarios y roles</h3>
+            <p data-i18n="proj.auth.desc">Inicio de sesión seguro, perfiles y administración de usuarios, con una aplicación web que lo consume.</p>
+            <div class="mt-auto flex flex-wrap gap-2 pt-2">
               <a href="https://github.com/Xpronoob/ts-authentication-api" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-github"></i> <span data-i18n="proj.backend">Backend</span></a>
               <a href="https://github.com/Xpronoob/react-authentication-router" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-github"></i> <span data-i18n="proj.frontend">Frontend</span></a>
             </div>
           </article>
-
-          <!-- Salón -->
-          <article class="card flex flex-col">
-            <div class="mb-3 aspect-video overflow-hidden rounded-lg bg-slate-100 dark:bg-slate-800"></div>
-            <h3 class="font-semibold">Utopía Beauty Salón</h3>
-            <p data-i18n="proj.salon.desc" class="mt-1 text-sm text-slate-600 dark:text-slate-400">Sitio para cliente real (salón de belleza), desplegado en VPS con Cloudflare.</p>
-            <div class="mt-3 flex flex-wrap gap-2">
-              <span class="pill">JavaScript</span><span class="pill">VPS</span><span class="pill">Cloudflare</span>
-            </div>
-            <div class="mt-4 flex flex-wrap gap-2">
+          <article class="card">
+            <h3 data-i18n="proj.salon.title">Sitio para salón de belleza</h3>
+            <p data-i18n="proj.salon.desc">Proyecto universitario para un salón de belleza real, publicado en servidor propio con Cloudflare.</p>
+            <div class="mt-auto flex flex-wrap gap-2 pt-2">
               <a href="https://github.com/Xpronoob/SalonBellezaWeb" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-github"></i> <span data-i18n="proj.code">Código</span></a>
             </div>
           </article>
-
-          <!-- Portafolio -->
-          <article class="card flex flex-col">
-            <div class="mb-3 aspect-video overflow-hidden rounded-lg bg-slate-100 dark:bg-slate-800">
-              <img src="./img/ssPortfolio.PNG" alt="Portafolio" loading="lazy" class="h-full w-full object-cover" />
-            </div>
-            <h3 data-i18n="proj.portfolio.title" class="font-semibold">Portafolio Web</h3>
-            <p data-i18n="proj.portfolio.desc" class="mt-1 text-sm text-slate-600 dark:text-slate-400">Este sitio: portafolio en Node.js + TailwindCSS.</p>
-            <div class="mt-3 flex flex-wrap gap-2">
-              <span class="pill">Node.js</span><span class="pill">Tailwind</span>
-            </div>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <a href="https://github.com/Xpronoob/Portafolio" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-github"></i> <span data-i18n="proj.code">Código</span></a>
-              <a href="https://portfolio-xpronoobs-projects.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fas fa-eye"></i> <span data-i18n="proj.live">Ver web</span></a>
-            </div>
-          </article>
         </div>
-        <p data-i18n="proj.nda" class="mt-4 text-sm italic text-slate-500 dark:text-slate-400">Trabajo profesional en Fintech bajo NDA — no público.</p>
+      </section>
+
+      <!-- FORMACIÓN -->
+      <section id="formacion" class="flex flex-col gap-6">
+        <h2 data-i18n="edu.title" class="section-title">Formación</h2>
+        <div class="grid gap-6 sm:grid-cols-3">
+          <div class="flex flex-col gap-1"><b data-i18n="edu.degree" class="font-semibold">Bachillerato en Ingeniería en Sistemas de Computación</b><span class="text-sm muted">Universidad Fidélitas · 2024</span></div>
+          <div class="flex flex-col gap-1"><b data-i18n="edu.cert" class="font-semibold">CCNAv7: Switching, Routing and Wireless Essentials</b><span class="text-sm muted">Cisco Networking Academy · 2023</span></div>
+          <div class="flex flex-col gap-1"><b data-i18n="edu.lang" class="font-semibold">Idiomas</b><span data-i18n="edu.lang.d" class="text-sm muted">Español nativo · Inglés básico</span></div>
+        </div>
       </section>
 
       <!-- CONTACTO -->
-      <section id="contacto" class="py-8 text-center">
-        <h2 data-i18n="contact.title" class="mb-2 text-2xl font-semibold">Contacto</h2>
-        <p data-i18n="contact.subtitle" class="mb-5 text-slate-600 dark:text-slate-400">¿Tienes un proyecto o reto técnico? Hablemos.</p>
-        <div class="flex flex-wrap justify-center gap-2">
-          <a href="https://github.com/xpronoob" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+      <section id="contacto" class="flex scroll-mt-20 flex-col items-start gap-4 rounded-xl bg-accent-soft p-8 dark:bg-accent-deep">
+        <h2 data-i18n="contact.title" class="section-title">Contacto</h2>
+        <p data-i18n="contact.subtitle" class="muted">¿Tienes un proyecto, un reto técnico o una vacante? Hablemos.</p>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://github.com/xpronoob" target="_blank" rel="noopener noreferrer" class="btn-primary"><i class="fa-brands fa-github"></i> GitHub</a>
           <a href="https://wa.me/50683777700" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
-          <a href="https://t.me/xpronoob" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-telegram"></i> Telegram</a>
           <!-- Ocultos hasta tener datos: quitar 'hidden' y poner href real para activar -->
           <a href="#" class="btn-outline" hidden><i class="fa-solid fa-envelope"></i> Email</a>
           <a href="#" class="btn-outline" hidden><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
@@ -201,7 +232,7 @@
       </section>
     </main>
 
-    <footer class="mx-auto max-w-3xl px-4 py-8 text-center text-sm text-slate-500 dark:text-slate-400">
+    <footer class="mx-auto max-w-5xl px-4 py-8 text-sm muted">
       <p data-i18n="footer.note">Construido de extremo a extremo · Desplegado en producción</p>
     </footer>
 

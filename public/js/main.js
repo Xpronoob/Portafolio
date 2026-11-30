@@ -9,11 +9,11 @@ function setThemeIcon() {
   if (icon) icon.className = isDark ? 'fa-solid fa-sun' : 'fa-solid fa-moon'
 }
 
-if (localStorage.getItem('darkMode') === 'true') html.classList.add('dark')
+try { if (localStorage.getItem('darkMode') === 'true') html.classList.add('dark') } catch {}
 
 document.querySelector('#themeToggle')?.addEventListener('click', () => {
   html.classList.toggle('dark')
-  localStorage.setItem('darkMode', html.classList.contains('dark'))
+  try { localStorage.setItem('darkMode', html.classList.contains('dark')) } catch {}
   setThemeIcon()
 })
 
